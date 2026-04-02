@@ -1,0 +1,146 @@
+[
+  {
+    "CountryName": "United States of America",
+    "CurrencyName": "United States Dollar",
+    "CountryCode": "US",
+    "CurrencyCode": "USD"
+  },
+  {
+    "CountryName": "Canada",
+    "CurrencyName": "Canadian Dollar",
+    "CountryCode": "CA",
+    "CurrencyCode": "CAD"
+  },
+  {
+    "CountryName": "United Kingdom",
+    "CurrencyName": "Pound Sterling",
+    "CountryCode": "GB",
+    "CurrencyCode": "GBP"
+  },
+  {
+    "CountryName": "India",
+    "CurrencyName": "Indian Rupee",
+    "CountryCode": "IN",
+    "CurrencyCode": "INR"
+  },
+  {
+    "CountryName": "Japan",
+    "CurrencyName": "Japanese Yen",
+    "CountryCode": "JP",
+    "CurrencyCode": "JPY"
+  },
+  {
+    "CountryName": "Germany",
+    "CurrencyName": "Euro",
+    "CountryCode": "DE",
+    "CurrencyCode": "EUR"
+  },
+  {
+    "CountryName": "Australia",
+    "CurrencyName": "Australian Dollar",
+    "CountryCode": "AU",
+    "CurrencyCode": "AUD"
+  },
+  {
+    "CountryName": "China",
+    "CurrencyName": "Yuan Renminbi",
+    "CountryCode": "CN",
+    "CurrencyCode": "CNY"
+  },
+  {
+    "CountryName": "South Africa",
+    "CurrencyName": "South African Rand",
+    "CountryCode": "ZA",
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "CountryName": "United Arab Emirates",
+    "CurrencyName": "UAE Dirham",
+    "CountryCode": "AE",
+    "CurrencyCode": "AED"
+  },
+  {
+    "CountryName": "France",
+    "CurrencyName": "Euro",
+    "CountryCode": "FR",
+    "CurrencyCode": "EUR"
+  },
+  {
+    "CountryName": "Italy",
+    "CurrencyName": "Euro",
+    "CountryCode": "IT",
+    "CurrencyCode": "EUR"
+  },
+  {
+    "CountryName": "Spain",
+    "CurrencyName": "Euro",
+    "CountryCode": "ES",
+    "CurrencyCode": "EUR"
+  },
+  {
+    "CountryName": "Netherlands",
+    "CurrencyName": "Euro",
+    "CountryCode": "NL",
+    "CurrencyCode": "EUR"
+  },
+  {
+    "CountryName": "Switzerland",
+    "CurrencyName": "Swiss Franc",
+    "CountryCode": "CH",
+    "CurrencyCode": "CHF"
+  },
+  {
+    "CountryName": "Sweden",
+    "CurrencyName": "Swedish Krona",
+    "CountryCode": "SE",
+    "CurrencyCode": "SEK"
+  },
+  {
+    "CountryName": "Norway",
+    "CurrencyName": "Norwegian Krone",
+    "CountryCode": "NO",
+    "CurrencyCode": "NOK"
+  },
+  {
+    "CountryName": "Singapore",
+    "CurrencyName": "Singapore Dollar",
+    "CountryCode": "SG",
+    "CurrencyCode": "SGD"
+  },
+  {
+    "CountryName": "South Korea",
+    "CurrencyName": "South Korean Won",
+    "CountryCode": "KR",
+    "CurrencyCode": "KRW"
+  },
+  {
+    "CountryName": "Brazil",
+    "CurrencyName": "Brazilian Real",
+    "CountryCode": "BR",
+    "CurrencyCode": "BRL"
+  },
+  {
+    "CountryName": "Mexico",
+    "CurrencyName": "Mexican Peso",
+    "CountryCode": "MX",
+    "CurrencyCode": "MXN"
+  },
+  {
+    "CountryName": "New Zealand",
+    "CurrencyName": "New Zealand Dollar",
+    "CountryCode": "NZ",
+    "CurrencyCode": "NZD"
+  },
+  {
+    "CountryName": "Saudi Arabia",
+    "CurrencyName": "Saudi Riyal",
+    "CountryCode": "SA",
+    "CurrencyCode": "SAR"
+  },
+  {
+    "CountryName": "Turkey",
+    "CurrencyName": "Turkish Lira",
+    "CountryCode": "TR",
+    "CurrencyCode": "TRY"
+  }
+]
